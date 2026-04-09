@@ -1,0 +1,47 @@
+=====================================
+         STERLING TECH SOLUTIONS
+         123 Corporate Park, Suite 400
+         Austin, TX 78701
+=====================================
+
+PAY STUB
+
+Employee Name:    Jordan Rivera
+Employee ID:      EMP-4821
+Department:       Software Engineering
+Pay Period:       March 1, 2026 – March 31, 2026
+Pay Date:         April 5, 2026
+
+-------------------------------------
+EARNINGS
+-------------------------------------
+Base Salary:                $7,500.00
+Overtime:                   $0.00
+Bonus:                      $250.00
+-------------------------------------
+GROSS PAY:                  $7,750.00
+-------------------------------------
+
+DEDUCTIONS
+-------------------------------------
+Federal Tax:               -$1,162.50
+State Tax:                 -$387.50
+Social Security:           -$480.50
+Medicare:                  -$112.38
+Health Insurance:          -$200.00
+401(k) Contribution:       -$387.50
+-------------------------------------
+Total Deductions:          -$2,730.38
+-------------------------------------
+
+NET PAY:                    $5,019.62
+-------------------------------------
+
+Employer: Sterling Tech Solutions
+YTD Gross:                 $22,500.00
+YTD Net:                   $15,058.86
+
+Direct Deposit: ****4729
+
+For questions: payroll@sterlingtech.example.com
+=====================================
